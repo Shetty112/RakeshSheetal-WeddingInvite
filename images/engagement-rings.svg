@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Traditional Indian Engagement Ring Exchange Illustration">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#FFF7EA"/>
+      <stop offset="55%" stop-color="#F6E5CF"/>
+      <stop offset="100%" stop-color="#EBD1B3"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5DC8B"/>
+      <stop offset="35%" stop-color="#D4AF37"/>
+      <stop offset="70%" stop-color="#B0842A"/>
+      <stop offset="100%" stop-color="#E8C66B"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCE7A2"/>
+      <stop offset="50%" stop-color="#C89D4C"/>
+      <stop offset="100%" stop-color="#8C641D"/>
+    </linearGradient>
+    <linearGradient id="maroonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7D1B2E"/>
+      <stop offset="100%" stop-color="#4A0E17"/>
+    </linearGradient>
+    <radialGradient id="roseGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#EABEC3"/>
+      <stop offset="55%" stop-color="#C9848B"/>
+      <stop offset="100%" stop-color="#8E424D"/>
+    </radialGradient>
+    <radialGradient id="lotusGrad" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F8D7DC"/>
+      <stop offset="60%" stop-color="#D48B96"/>
+      <stop offset="100%" stop-color="#9A4E5A"/>
+    </radialGradient>
+    <radialGradient id="ringShine" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="30%" stop-color="#FCE9A6"/>
+      <stop offset="70%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7120"/>
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#4A0E17" flood-opacity="0.18"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Warm Champagne Backdrop -->
+  <rect width="600" height="400" fill="url(#bgGlow)"/>
+
+  <!-- Subtle Temple Arch Frame -->
+  <path d="M55,370 L55,155 C55,95 145,75 215,55 C255,44 285,28 300,18 C315,28 345,44 385,55 C455,75 545,95 545,155 L545,370 Z"
+        fill="none" stroke="url(#goldGrad)" stroke-width="2" opacity="0.55"/>
+  <path d="M68,360 L68,160 C68,107 152,88 220,68 C258,57 286,42 300,32 C314,42 342,57 380,68 C448,88 532,107 532,160 L532,360 Z"
+        fill="none" stroke="#7D1B2E" stroke-width="1" stroke-dasharray="4 4" opacity="0.35"/>
+
+  <!-- Mandala Halo Behind Platter -->
+  <g transform="translate(300, 215)" opacity="0.28">
+    <circle r="135" fill="none" stroke="#C89D4C" stroke-width="1.2"/>
+    <circle r="122" fill="none" stroke="#7D1B2E" stroke-width="1" stroke-dasharray="3 5"/>
+    <g stroke="#C89D4C" stroke-width="1" fill="none">
+      <ellipse rx="135" ry="38" transform="rotate(0)"/>
+      <ellipse rx="135" ry="38" transform="rotate(30)"/>
+      <ellipse rx="135" ry="38" transform="rotate(60)"/>
+      <ellipse rx="135" ry="38" transform="rotate(90)"/>
+      <ellipse rx="135" ry="38" transform="rotate(120)"/>
+      <ellipse rx="135" ry="38" transform="rotate(150)"/>
+    </g>
+  </g>
+
+  <!-- Hanging Floral Toran Garlands at Top -->
+  <g opacity="0.9">
+    <path d="M75,115 Q185,158 300,98 Q415,158 525,115" fill="none" stroke="#4D6E48" stroke-width="2"/>
+    <!-- Jasmine & Rose Garland Beads -->
+    <circle cx="115" cy="126" r="6" fill="#FFFDF8" stroke="#D4AF37" stroke-width="0.8"/>
+    <circle cx="145" cy="133" r="7.5" fill="url(#roseGrad)"/>
+    <circle cx="178" cy="136" r="6" fill="#FFFDF8" stroke="#D4AF37" stroke-width="0.8"/>
+    <circle cx="212" cy="132" r="7.5" fill="url(#roseGrad)"/>
+    <circle cx="248" cy="122" r="6" fill="#FFFDF8" stroke="#D4AF37" stroke-width="0.8"/>
+    <circle cx="300" cy="100" r="9" fill="url(#roseGrad)" stroke="#D4AF37" stroke-width="1"/>
+    <circle cx="352" cy="122" r="6" fill="#FFFDF8" stroke="#D4AF37" stroke-width="0.8"/>
+    <circle cx="388" cy="132" r="7.5" fill="url(#roseGrad)"/>
+    <circle cx="422" cy="136" r="6" fill="#FFFDF8" stroke="#D4AF37" stroke-width="0.8"/>
+    <circle cx="455" cy="133" r="7.5" fill="url(#roseGrad)"/>
+    <circle cx="485" cy="126" r="6" fill="#FFFDF8" stroke="#D4AF37" stroke-width="0.8"/>
+  </g>
+
+  <!-- Ornate Antique Gold Engagement Thali (Platter) -->
+  <g transform="translate(300, 245)" filter="url(#softShadow)">
+    <!-- Outer Scalloped Rim -->
+    <ellipse cx="0" cy="16" rx="188" ry="86" fill="url(#goldRim)"/>
+    <ellipse cx="0" cy="12" rx="184" ry="82" fill="url(#goldGrad)"/>
+    <ellipse cx="0" cy="12" rx="166" ry="71" fill="#FBF2E1" stroke="#B0842A" stroke-width="1.8"/>
+    <ellipse cx="0" cy="12" rx="154" ry="63" fill="url(#maroonGrad)" opacity="0.92"/>
+    <ellipse cx="0" cy="12" rx="146" ry="58" fill="none" stroke="#F5DC8B" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+    <!-- Velvet Lotus Cushion in Center of Thali -->
+    <ellipse cx="0" cy="6" rx="92" ry="40" fill="#5E1220" stroke="#D4AF37" stroke-width="1.5"/>
+    <ellipse cx="0" cy="4" rx="78" ry="32" fill="#841E33"/>
+  </g>
+
+  <!-- Decorative Roses & Leaves Nestled on the Platter -->
+  <g transform="translate(178, 252)">
+    <path d="M-24,8 C-34,-6 -16,-22 0,-8 C-4,4 -14,12 -24,8 Z" fill="#5A7A4E"/>
+    <path d="M22,12 C34,2 28,-18 10,-10 C10,2 14,10 22,12 Z" fill="#46633B"/>
+    <circle cx="0" cy="0" r="18" fill="url(#roseGrad)" stroke="#7D1B2E" stroke-width="0.8"/>
+    <path d="M-10,-4 C-4,-12 8,-10 10,-2 C12,6 2,12 -6,8 C-12,4 -12,-2 -6,-5 C0,-8 6,-4 4,2 C2,5 -3,5 -4,1" fill="none" stroke="#FCE8EC" stroke-width="1.4" opacity="0.85"/>
+  </g>
+  <g transform="translate(422, 252)">
+    <path d="M24,8 C34,-6 16,-22 0,-8 C4,4 14,12 24,8 Z" fill="#5A7A4E"/>
+    <path d="M-22,12 C-34,2 -28,-18 -10,-10 C-10,2 -14,10 -22,12 Z" fill="#46633B"/>
+    <circle cx="0" cy="0" r="18" fill="url(#roseGrad)" stroke="#7D1B2E" stroke-width="0.8"/>
+    <path d="M-10,-4 C-4,-12 8,-10 10,-2 C12,6 2,12 -6,8 C-12,4 -12,-2 -6,-5 C0,-8 6,-4 4,2 C2,5 -3,5 -4,1" fill="none" stroke="#FCE8EC" stroke-width="1.4" opacity="0.85"/>
+  </g>
+
+  <!-- Sacred Lotus Blooms Flanking Front -->
+  <g transform="translate(222, 286) scale(0.82)">
+    <path d="M0,14 C-18,12 -28,0 -22,-12 C-12,-4 -6,4 0,14 Z" fill="url(#lotusGrad)"/>
+    <path d="M0,14 C18,12 28,0 22,-12 C12,-4 6,4 0,14 Z" fill="url(#lotusGrad)"/>
+    <path d="M0,14 C-12,4 -14,-14 0,-24 C14,-14 12,4 0,14 Z" fill="#F8D8DE" stroke="#B56B73" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(378, 286) scale(0.82)">
+    <path d="M0,14 C-18,12 -28,0 -22,-12 C-12,-4 -6,4 0,14 Z" fill="url(#lotusGrad)"/>
+    <path d="M0,14 C18,12 28,0 22,-12 C12,-4 6,4 0,14 Z" fill="url(#lotusGrad)"/>
+    <path d="M0,14 C-12,4 -14,-14 0,-24 C14,-14 12,4 0,14 Z" fill="#F8D8DE" stroke="#B56B73" stroke-width="0.8"/>
+  </g>
+
+  <!-- Intertwined Golden Engagement Rings -->
+  <g transform="translate(300, 214)" filter="url(#softShadow)">
+    <!-- Back Ring (Groom's Band) -->
+    <g transform="translate(-26, 6) rotate(-14)">
+      <ellipse cx="0" cy="0" rx="44" ry="38" fill="none" stroke="#8C641D" stroke-width="12"/>
+      <ellipse cx="0" cy="0" rx="44" ry="38" fill="none" stroke="url(#ringShine)" stroke-width="9"/>
+      <ellipse cx="0" cy="0" rx="40" ry="34" fill="none" stroke="#FFF4C8" stroke-width="1.2" opacity="0.8"/>
+    </g>
+    <!-- Front Ring (Bride's Solitaire Ring) -->
+    <g transform="translate(26, 10) rotate(14)">
+      <ellipse cx="0" cy="0" rx="42" ry="36" fill="none" stroke="#8C641D" stroke-width="11"/>
+      <ellipse cx="0" cy="0" rx="42" ry="36" fill="none" stroke="url(#ringShine)" stroke-width="8"/>
+      <ellipse cx="0" cy="0" rx="38" ry="32" fill="none" stroke="#FFF4C8" stroke-width="1.2" opacity="0.8"/>
+      <!-- Solitaire Diamond Crown -->
+      <g transform="translate(0, -40)">
+        <polygon points="0,-16 14,-4 9,8 -9,8 -14,-4" fill="#FFFFFF" stroke="#D4AF37" stroke-width="1.8" filter="url(#glow)"/>
+        <polygon points="0,-16 6,-4 0,8 -6,-4" fill="#E6F4FA" opacity="0.85"/>
+        <line x1="-14" y1="-4" x2="14" y2="-4" stroke="#B8DDF0" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Subtle Golden Sparkle Accents -->
+  <g fill="#D4AF37" filter="url(#glow)">
+    <path d="M275,135 L278,143 L286,146 L278,149 L275,157 L272,149 L264,146 L272,143 Z"/>
+    <path d="M348,148 L350,154 L356,156 L350,158 L348,164 L346,158 L340,156 L346,154 Z" opacity="0.85"/>
+    <path d="M225,180 L227,185 L232,187 L227,189 L225,194 L223,189 L218,187 L223,185 Z" opacity="0.7"/>
+    <path d="M375,178 L377,183 L382,185 L377,187 L375,192 L373,187 L368,185 L373,183 Z" opacity="0.7"/>
+  </g>
+
+  <!-- Scattered Petals in Foreground -->
+  <ellipse cx="265" cy="318" rx="9" ry="5" transform="rotate(-20 265 318)" fill="#C9848B" opacity="0.75"/>
+  <ellipse cx="332" cy="322" rx="8" ry="4.5" transform="rotate(24 332 322)" fill="#D9A1A6" opacity="0.8"/>
+  <ellipse cx="300" cy="328" rx="7" ry="4" transform="rotate(-6 300 328)" fill="#B56B73" opacity="0.7"/>
+</svg>
