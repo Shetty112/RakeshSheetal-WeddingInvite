@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="Tengina Vana Coconut Grove and Sri Anjaneya Temple Venue Illustration">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A111D"/>
+      <stop offset="42%" stop-color="#8B3748"/>
+      <stop offset="78%" stop-color="#D99B78"/>
+      <stop offset="100%" stop-color="#F7DFC2"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="62%" r="45%">
+      <stop offset="0%" stop-color="#FFF2C4" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#F2B863" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D99B78" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGate" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8C641D"/>
+      <stop offset="35%" stop-color="#E7C66C"/>
+      <stop offset="70%" stop-color="#C89D4C"/>
+      <stop offset="100%" stop-color="#7D5615"/>
+    </linearGradient>
+    <linearGradient id="courtyard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DFC4A4"/>
+      <stop offset="100%" stop-color="#C5A07A"/>
+    </linearGradient>
+    <filter id="lanternGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Romantic Twilight Sky -->
+  <rect width="720" height="420" fill="url(#skyGrad)"/>
+  <ellipse cx="360" cy="240" rx="280" ry="160" fill="url(#sunGlow)"/>
+
+  <!-- Distant Heritage Sri Anjaneya Temple Gopuram Silhouette -->
+  <g transform="translate(525, 165)" opacity="0.88">
+    <!-- Stepped Temple Tower -->
+    <polygon points="-44,125 44,125 34,92 -34,92" fill="#5A1B27"/>
+    <polygon points="-34,92 34,92 26,64 -26,64" fill="#68212F"/>
+    <polygon points="-25,64 25,64 18,40 -18,40" fill="#772837"/>
+    <polygon points="-16,40 16,40 9,20 -9,20" fill="#852F40"/>
+    <!-- Kalash Spire -->
+    <path d="M-8,20 L8,20 L4,8 L-4,8 Z" fill="#D4AF37"/>
+    <circle cx="0" cy="4" r="3.5" fill="#FFE680"/>
+    <!-- Subtle Temple Trim Lines -->
+    <line x1="-38" y1="92" x2="38" y2="92" stroke="#E7C66C" stroke-width="1" opacity="0.65"/>
+    <line x1="-29" y1="64" x2="29" y2="64" stroke="#E7C66C" stroke-width="1" opacity="0.65"/>
+    <line x1="-20" y1="40" x2="20" y2="40" stroke="#E7C66C" stroke-width="1" opacity="0.65"/>
+  </g>
+
+  <!-- Soft Foliage & Coconut Grove (Tengina Vana) Horizon -->
+  <path d="M0,295 Q110,260 220,285 Q340,255 470,285 Q600,260 720,288 L720,335 L0,335 Z" fill="#2F4A2D"/>
+  <path d="M0,308 Q160,284 310,305 Q480,282 720,306 L720,340 L0,340 Z" fill="#233822"/>
+
+  <!-- Swaying Coconut Palms Left & Right (Tengina Vana) -->
+  <!-- Left Tall Palm -->
+  <g>
+    <path d="M95,335 Q112,235 128,132" fill="none" stroke="#4D3324" stroke-width="11" stroke-linecap="round"/>
+    <path d="M98,335 Q114,235 130,132" fill="none" stroke="#6E4B37" stroke-width="4" stroke-linecap="round"/>
+    <!-- Palm Fronds -->
+    <g transform="translate(128, 130)" fill="#2F542E">
+      <path d="M0,0 Q-48,-24 -86,10 Q-46,-4 0,4 Z"/>
+      <path d="M0,0 Q-32,-42 -66,-34 Q-32,-20 0,2 Z"/>
+      <path d="M0,0 Q18,-48 64,-34 Q28,-22 0,2 Z"/>
+      <path d="M0,0 Q52,-22 88,16 Q46,-2 0,4 Z"/>
+      <path d="M0,0 Q-16,24 -52,52 Q-20,22 0,4 Z"/>
+      <path d="M0,0 Q24,22 52,50 Q18,22 0,4 Z"/>
+    </g>
+  </g>
+
+  <!-- Left Secondary Palm -->
+  <g>
+    <path d="M46,342 Q55,260 66,182" fill="none" stroke="#3F281C" stroke-width="8" stroke-linecap="round"/>
+    <g transform="translate(66, 180)" fill="#3A6338">
+      <path d="M0,0 Q-38,-22 -64,8 Q-36,-4 0,3 Z"/>
+      <path d="M0,0 Q12,-36 52,-26 Q22,-16 0,2 Z"/>
+      <path d="M0,0 Q42,-12 68,18 Q36,0 0,3 Z"/>
+      <path d="M0,0 Q-18,-36 -48,-30 Q-22,-18 0,2 Z"/>
+    </g>
+  </g>
+
+  <!-- Right Tall Palm -->
+  <g>
+    <path d="M625,335 Q606,232 588,125" fill="none" stroke="#4D3324" stroke-width="11" stroke-linecap="round"/>
+    <g transform="translate(588, 123)" fill="#2F542E">
+      <path d="M0,0 Q-52,-22 -88,16 Q-46,-2 0,4 Z"/>
+      <path d="M0,0 Q-18,-48 -64,-34 Q-28,-22 0,2 Z"/>
+      <path d="M0,0 Q32,-42 66,-34 Q32,-20 0,2 Z"/>
+      <path d="M0,0 Q48,-24 86,10 Q46,-4 0,4 Z"/>
+      <path d="M0,0 Q-24,22 -52,50 Q-18,22 0,4 Z"/>
+      <path d="M0,0 Q16,24 52,52 Q20,22 0,4 Z"/>
+    </g>
+  </g>
+
+  <!-- Stone Courtyard & Sacred Approach Path -->
+  <rect x="0" y="325" width="720" height="95" fill="url(#courtyard)"/>
+  <polygon points="295,325 425,325 510,420 210,420" fill="#F2DEC4" stroke="#B68B59" stroke-width="1.2"/>
+
+  <!-- Traditional Ceremonial Welcome Mandap Arch at Tengina Vana -->
+  <g transform="translate(360, 260)">
+    <!-- Stone & Gold Pillars -->
+    <rect x="-126" y="-82" width="18" height="152" fill="#6B1426" stroke="url(#goldGate)" stroke-width="2"/>
+    <rect x="108" y="-82" width="18" height="152" fill="#6B1426" stroke="url(#goldGate)" stroke-width="2"/>
+    <!-- Decorative Pillar Capitals -->
+    <rect x="-132" y="-88" width="30" height="10" rx="2" fill="url(#goldGate)"/>
+    <rect x="102" y="-88" width="30" height="10" rx="2" fill="url(#goldGate)"/>
+    <rect x="-132" y="64" width="30" height="10" rx="2" fill="url(#goldGate)"/>
+    <rect x="102" y="64" width="30" height="10" rx="2" fill="url(#goldGate)"/>
+
+    <!-- Scalloped Traditional Top Beam & Arch -->
+    <path d="M-126,-84 L126,-84 L108,-112 L0,-134 L-108,-112 Z" fill="#540E1B" stroke="url(#goldGate)" stroke-width="2.2"/>
+    <circle cx="0" cy="-140" r="5" fill="#FFE680" filter="url(#lanternGlow)"/>
+    <path d="M-108,-82 Q-54,-46 0,-80 Q54,-46 108,-82" fill="none" stroke="#4D6E48" stroke-width="3"/>
+
+    <!-- Jasmine & Rose Floral Toran -->
+    <circle cx="-78" cy="-68" r="6.5" fill="#FFFDF8"/>
+    <circle cx="-54" cy="-60" r="7.5" fill="#D98A92"/>
+    <circle cx="-28" cy="-68" r="6.5" fill="#F2B84B"/>
+    <circle cx="0" cy="-80" r="9" fill="#D98A92" stroke="#FFE680" stroke-width="1"/>
+    <circle cx="28" cy="-68" r="6.5" fill="#F2B84B"/>
+    <circle cx="54" cy="-60" r="7.5" fill="#D98A92"/>
+    <circle cx="78" cy="-68" r="6.5" fill="#FFFDF8"/>
+
+    <!-- Hanging Golden Brass Lanterns -->
+    <g transform="translate(-85, -36)">
+      <line x1="0" y1="-34" x2="0" y2="-10" stroke="#E7C66C" stroke-width="1.5"/>
+      <polygon points="-7,-10 7,-10 10,8 -10,8" fill="#FFE680" stroke="#9A7120" stroke-width="1.2" filter="url(#lanternGlow)"/>
+    </g>
+    <g transform="translate(85, -36)">
+      <line x1="0" y1="-34" x2="0" y2="-10" stroke="#E7C66C" stroke-width="1.5"/>
+      <polygon points="-7,-10 7,-10 10,8 -10,8" fill="#FFE680" stroke="#9A7120" stroke-width="1.2" filter="url(#lanternGlow)"/>
+    </g>
+
+    <!-- Sacred Rangoli / Lotus Motif on Path -->
+    <g transform="translate(0, 108)" opacity="0.72">
+      <ellipse cx="0" cy="0" rx="48" ry="14" fill="none" stroke="#8C2639" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <ellipse cx="0" cy="0" rx="30" ry="8" fill="#D98A92" opacity="0.45"/>
+      <circle cx="0" cy="0" r="5" fill="#D4AF37"/>
+    </g>
+  </g>
+
+  <!-- Subtle Floating Rose Petals & Fireflies -->
+  <g fill="#FFE680" opacity="0.85">
+    <circle cx="195" cy="220" r="2"/>
+    <circle cx="235" cy="195" r="1.5"/>
+    <circle cx="485" cy="215" r="2"/>
+    <circle cx="520" cy="180" r="1.5"/>
+  </g>
+</svg>
