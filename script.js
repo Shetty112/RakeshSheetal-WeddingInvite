@@ -1,11 +1,10 @@
 /* ============================================================================
    RAKESH & SHEETAL — MINIMAL FULL-SCREEN EDITORIAL SLIDESHOW
-   Standalone Cover Gate · 8-Slide Deck · Cascading Scroll Animations · Silent
+   Standalone Cover Gate · 6-Slide Deck · Cascading Scroll Animations
    ============================================================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
   initInvitationDeck();
-  initCollageLightbox();
   initBlessingsForm();
   init3DTilt();
   initBackgroundMusic();
@@ -29,7 +28,7 @@ function initInvitationDeck() {
   if (!slides.length || !deck) return;
 
   // Slides where the right-edge micro-dots sit over a light ivory/blush surface
-  const lightSlideIndices = new Set([0, 4, 6]);
+  const lightSlideIndices = new Set([0, 2, 4]);
   let isOpened = false;
   let current = 0;
   let isTransitioning = false;
@@ -133,9 +132,6 @@ function initInvitationDeck() {
     (event) => {
       if (!isOpened) return;
 
-      const lightbox = document.getElementById('collageLightbox');
-      if (lightbox && !lightbox.hidden) return;
-
       const activeSlide = slides[current];
       const hasOverflow = activeSlide.scrollHeight > activeSlide.clientHeight + 6;
 
@@ -186,9 +182,6 @@ function initInvitationDeck() {
     (event) => {
       if (!isOpened) return;
 
-      const lightbox = document.getElementById('collageLightbox');
-      if (lightbox && !lightbox.hidden) return;
-
       const deltaY = touchStartY - event.changedTouches[0].clientY;
       const deltaX = touchStartX - event.changedTouches[0].clientX;
 
@@ -218,9 +211,6 @@ function initInvitationDeck() {
     const tag = document.activeElement?.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA') return;
 
-    const lightbox = document.getElementById('collageLightbox');
-    if (lightbox && !lightbox.hidden) return;
-
     if (event.key === 'ArrowDown' || event.key === 'PageDown' || event.key === ' ') {
       event.preventDefault();
       goToSlide(current + 1);
@@ -231,35 +221,7 @@ function initInvitationDeck() {
   });
 }
 
-/* 2. Minimal Collage Lightbox */
-function initCollageLightbox() {
-  const trigger = document.getElementById('collageTrigger');
-  const lightbox = document.getElementById('collageLightbox');
-  const backdrop = document.getElementById('lightboxBackdrop');
-  const closeBtn = document.getElementById('lightboxCloseBtn');
-
-  if (!trigger || !lightbox || !closeBtn) return;
-
-  const open = () => {
-    lightbox.hidden = false;
-    closeBtn.focus();
-  };
-
-  const close = () => {
-    lightbox.hidden = true;
-    trigger.focus();
-  };
-
-  trigger.addEventListener('click', open);
-  closeBtn.addEventListener('click', close);
-  if (backdrop) backdrop.addEventListener('click', close);
-
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && !lightbox.hidden) close();
-  });
-}
-
-/* 3. Leave Your Blessings (WhatsApp 7406896001 & Email rakeshnagathan7@gmail.com) */
+/* 2. Leave Your Blessings (WhatsApp 7406896001 & Email rakeshnagathan7@gmail.com) */
 function initBlessingsForm() {
   const nameInput = document.getElementById('wishName');
   const messageInput = document.getElementById('wishMessage');
