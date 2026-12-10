@@ -949,7 +949,7 @@ button {
 }
 
 .bleed-split--blessings .bleed-photo {
-  object-position: center 22%;
+  object-position: center 62%;
 }
 
 .bleed-split__copy {
@@ -1675,7 +1675,7 @@ body.on-light-slide .micro-nav {
   }
 
   .bleed-split--blessings .bleed-split__photo img {
-    object-position: center 12%;
+    object-position: center 62%;
   }
 
   .bleed-split__photo--mandap {
@@ -1824,7 +1824,7 @@ body.on-light-slide .micro-nav {
   }
 
   .bleed-split--blessings .bleed-split__photo img {
-    object-position: center 15%;
+    object-position: center 64%;
   }
 
   .bleed-split--blessings .bleed-split__copy {
