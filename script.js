@@ -221,7 +221,7 @@ function initInvitationDeck() {
   });
 }
 
-/* 2. Leave Your Blessings (WhatsApp 7406896001 & Email rakeshnagathan7@gmail.com) */
+/* 2. Leave Your Blessings (WhatsApp & Email) */
 function initBlessingsForm() {
   const nameInput = document.getElementById('wishName');
   const messageInput = document.getElementById('wishMessage');
@@ -256,7 +256,7 @@ function initBlessingsForm() {
       'noopener,noreferrer'
     );
     if (feedbackEl) {
-      feedbackEl.textContent = 'Opening WhatsApp to send your blessing to 7406896001.';
+      feedbackEl.textContent = 'Opening WhatsApp to send your blessing.';
     }
   });
 
@@ -264,11 +264,11 @@ function initBlessingsForm() {
     const payload = buildMessage();
     if (!payload) return;
     const subject = `Wedding Blessings for Rakesh & Sheetal — from ${payload.name}`;
-    window.location.href = `mailto:rakeshnagathan7@gmail.com?subject=${encodeURIComponent(
+    window.location.href = `mailto:rashi.rs311226@gmail.com?subject=${encodeURIComponent(
       subject
     )}&body=${encodeURIComponent(payload.text)}`;
     if (feedbackEl) {
-      feedbackEl.textContent = 'Opening email to send your blessing to rakeshnagathan7@gmail.com.';
+      feedbackEl.textContent = 'Opening email to send your blessing.';
     }
   });
 }
